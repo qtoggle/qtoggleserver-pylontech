@@ -13,6 +13,9 @@ dependencies = [
     "python-pylontech",
 ]
 
+[project.entry-points."qtoggleserver.peripherals"]
+pylontech-battery = "qtoggleserver.pylontech:Battery"
+
 [dependency-groups]
 dev = [
     "pre-commit",
