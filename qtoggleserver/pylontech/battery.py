@@ -51,6 +51,24 @@ class Battery(polled.PolledPeripheral):
     READ_RETRY_SLEEP = 3
     READ_DEVS_INTERSLEEP = 1  # seconds
 
+    PARAMS = {
+        "serial_port": {
+            "display_name": "Serial Port",
+            "description": "The path of the serial device, such as /dev/ttyUSB0.",
+            "min": 1,
+            "group": "Connection",
+            "order": 10,
+        },
+        "serial_baud": {"display_name": "Baud Rate", "min": 1, "group": "Connection", "order": 20},
+        "dev_ids": {
+            "display_name": "Battery IDs",
+            "description": "The ids of the installed batteries. The ports show their values together.",
+            "min": 1,
+            "group": "Batteries",
+            "order": 30,
+        },
+    }
+
     logger = logging.getLogger(__name__)
 
     def __init__(
