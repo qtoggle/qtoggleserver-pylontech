@@ -42,6 +42,8 @@ class ImprovedPylontech(Pylontech):
 
 
 class Battery(polled.PolledPeripheral):
+    DISPLAY_NAME = "Pylontech Battery"
+
     DEFAULT_POLL_INTERVAL = 60
     DEFAULT_SERIAL_PORT = "/dev/ttyUSB0"
     DEFAULT_SERIAL_BAUD = 115200
