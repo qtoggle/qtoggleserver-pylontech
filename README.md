@@ -7,26 +7,12 @@ It provides Pylontech batteries support for qToggleServer.
 
 ## Install
 
-Install using pip:
-
-    pip install qtoggleserver-pylontech
+Install the `qtoggleserver-pylontech` package as shown in
+[Add-ons](https://github.com/qtoggle/qtoggleserver/wiki/Add-ons#installation), then restart qToggleServer.
 
 
 ## Usage
 
-##### `qtoggleserver.conf:`
-``` ini
-...
-peripherals = [
-    ...
-    {
-        driver = "qtoggleserver.pylontech.Battery"
-        name = "mybattery"              # an optional name of your choice
-        serial_port = "/dev/ttyUSB0"    # this is the default
-        serial_baud = 115200            # this is the default
-        dev_ids = [2, 3]                # list of battery ids installed
-    }
-    ...
-]
-...
-```
+In qToggleServer, open _Peripherals_, choose _Add Peripheral_ and pick _Pylontech Battery_ as the driver. The form
+describes each field. See [Peripheral Drivers](https://github.com/qtoggle/qtoggleserver/wiki/Peripheral-Drivers) for
+more.
